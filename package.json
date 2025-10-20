@@ -1,0 +1,24 @@
+{
+  "name": "luogu-paintboard-drawer",
+  "version": "1.0.0",
+  "description": "洛谷绘版自动绘图工具",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node main.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "node-fetch": "^3.3.2",
+    "pngjs": "^7.0.0"
+  },
+  "keywords": [ 
+    "luogu",
+    "paintboard",
+    "drawing",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
